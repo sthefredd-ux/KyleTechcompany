@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KyleTech - Grow Your Business in the Digital World</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: url('https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            min-height: 100vh;
+            position: relative;
+        }
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(15, 23, 42, 0.85); /* Dark overlay for readability */
+            z-index: 1;
+        }
+        header, .container, footer {
+            position: relative;
+            z-index: 2;
+        }
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background: rgba(0,0,0,0.3);
+            backdrop-filter: blur(8px);
+        }
+        h1 {
+            font-size: 4rem;
+            margin: 0;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.6);
+        }
+        h2 {
+            font-size: 1.9rem;
+            margin-top: 10px;
+            opacity: 0.95;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .section {
+            background: rgba(255,255,255,0.12);
+            border-radius: 18px;
+            padding: 35px;
+            margin: 30px 0;
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin: 40px 0;
+        }
+        .service-card {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 15px;
+            width: 300px;
+            text-align: center;
+            transition: transform 0.3s;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        form {
+            display: grid;
+            gap: 15px;
+            max-width: 550px;
+            margin: 0 auto;
+        }
+        input, select, button {
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+        input, select {
+            background: rgba(255,255,255,0.95);
+            color: #1e293b;
+        }
+        button {
+            background: #facc15;
+            color: #1e40af;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #fbbf24;
+            transform: scale(1.05);
+        }
+        .contact-buttons {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .whatsapp-btn, .email-btn {
+            display: inline-block;
+            padding: 16px 32px;
+            margin: 12px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+        .whatsapp-btn {
+            background: #25D366;
+            color: white;
+        }
+        .whatsapp-btn:hover {
+            background: #128C7E;
+            transform: scale(1.1);
+        }
+        .email-btn {
+            background: #facc15;
+            color: #1e40af;
+        }
+        .email-btn:hover {
+            background: #fbbf24;
+            transform: scale(1.1);
+        }
+        .inquiries { margin-top: 50px; }
+        .inquiry-item {
+            background: rgba(255,255,255,0.15);
+            padding: 14px;
+            border-radius: 10px;
+            margin: 12px 0;
+            border-left: 4px solid #facc15;
+        }
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(0,0,0,0.4);
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 2.8rem; }
+            .service-card { width: 100%; max-width: 320px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>KyleTech</h1>
+        <h2>We Put NGOs & Local Businesses on Your Screen</h2>
+        <p style="font-size:1.4rem;margin-top:25px;max-width:800px;margin-left:auto;margin-right:auto;">
+            In today's digital world, everyone is on their phone.<br>
+            Let us help you grow, get noticed, and win government funding.
+        </p>
+    </header>
+
+    <div class="container">
+
+        <div class="section">
+            <h2 style="text-align:center;">Our Mission</h2>
+            <ul style="font-size:1.4rem;line-height:2.2;">
+                <li>✔ Promote local businesses & NGOs</li>
+                <li>✔ Build modern, fast-loading, mobile-friendly websites</li>
+                <li>✔ Provide expert financial advice for growth & funding</li>
+            </ul>
+        </div>
+
+        <div class="services">
+            <div class="service-card">
+                <h3>Business Promotion</h3>
+                <p>Get seen by thousands on phones and computers</p>
+            </div>
+            <div class="service-card">
+                <h3>Website Development</h3>
+                <p>Professional, fast websites built with modern tech</p>
+            </div>
+            <div class="service-card">
+                <h3>Financial Growth Advice</h3>
+                <p>Strategies to attract investors & government grants</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 style="text-align:center;">Get In Touch Instantly</h2>
+            <div class="contact-buttons">
+                <a href="https://wa.me/27671027319?text=Hi%20KyleTech%21%20I'm%20interested%20in%20growing%20my%20business%20online." 
+                   class="whatsapp-btn" target="_blank">
+                   WhatsApp Us Now
+                </a>
+                <a href="mailto:sthefredd@gmail.com?subject=KyleTech Partnership Inquiry" 
+                   class="email-btn">
+                   Email Us Directly
+                </a>
+            </div>
+
+            <p style="text-align:center;font-size:1.3rem;margin-top:30px;">
+                <strong>Phone:</strong> <a href="tel:+27671027319" style="color:#facc15;text-decoration:none;">067 102 7319</a> 
+                &nbsp; | &nbsp; 
+                <strong>Email:</strong> <a href="mailto:sthefredd@gmail.com" style="color:#facc15;text-decoration:none;">sthefredd@gmail.com</a>
+            </p>
+        </div>
+
+        <div class="section">
+            <h2 style="text-align:center;">Submit Your Details</h2>
+            <p style="text-align:center;">We’ll contact you within 24 hours!</p>
+
+            <form id="inquiryForm">
+                <input type="text" id="name" placeholder="Your First Name" required>
+                <input type="text" id="surname" placeholder="Your Surname" required>
+                <input type="text" id="business" placeholder="Name of Your Business / NGO" required>
+                <select required>
+                    <option value="" disabled selected>Type of Business</option>
+                    <option>Local Shop / Restaurant</option>
+                    <option>NGO / Charity</option>
+                    <option>Startup</option>
+                    <option>Service Provider</option>
+                    <option>Other</option>
+                </select>
+                <button type="submit">Submit & Join KyleTech</button>
+            </form>
+        </div>
+
+        <div class="section inquiries">
+            <h2 style="text-align:center;">Recent Inquiries (Saved on this device)</h2>
+            <div id="inquiryList"></div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy;KyleTech services starting from as little as 99.99 zar |
